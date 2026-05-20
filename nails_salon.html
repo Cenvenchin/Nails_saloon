@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кор Nails — Салон маникюра и педикюра</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#main" class="logo">
+            <img src="логотип/Снимок%20экрана%202026-05-19%20165326-Photoroom.png" alt="Кор Nails">
+        </a>
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#main" class="nav-link active">Главная</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#price" class="nav-link">Прайс</a></li>
+                <li><a href="#portfolio" class="nav-link">Наши работы</a></li>
+            </ul>
+            <a href="service.html" class="btn-book-mobile">Записаться</a>
+        </nav>
+        <a href="service.html" class="btn-book">Записаться сейчас</a>
+    </header>
+
+    <section id="main" class="hero">
+        <div class="hero-content">
+            <p class="hero-tagline">Студия маникюра и педикюра</p>
+            <h1>Безупречный уход <span>за вашими ногтями</span></h1>
+            <p class="hero-text">Маникюр, педикюр, наращивание и дизайн — только то, что действительно нужно</p>
+            <a href="#services" class="btn-cta">Смотреть услуги</a>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="services-container">
+
+            <article class="service-card" data-service="manicure">
+                <img src="фото для раздела услуг/классический маникюрjpg.jpg" alt="Маникюр">
+                <div class="service-overlay"></div>
+                <h3 class="service-title">Маникюр</h3>
+                <a href="service_details.html?service=manicure" class="service-btn">Подробнее</a>
+            </article>
+
+            <article class="service-card" data-service="pedicure">
+                <img src="фото для раздела услуг/педикюр.jpg" alt="Педикюр">
+                <div class="service-overlay"></div>
+                <h3 class="service-title">Педикюр</h3>
+                <a href="service_details.html?service=pedicure" class="service-btn">Подробнее</a>
+            </article>
+
+            <article class="service-card" data-service="extension">
+                <img src="фото для раздела услуг/комплекс наращивание.jpg" alt="Наращивание ногтей">
+                <div class="service-overlay"></div>
+                <h3 class="service-title">Наращивание ногтей</h3>
+                <a href="service_details.html?service=extension" class="service-btn">Подробнее</a>
+            </article>
+
+            <article class="service-card" data-service="design">
+                <img src="фото для раздела услуг/дизайн ногтей.jpg" alt="Дизайн ногтей">
+                <div class="service-overlay"></div>
+                <h3 class="service-title">Дизайн ногтей</h3>
+                <a href="service_details.html?service=design" class="service-btn">Подробнее</a>
+            </article>
+
+            <article class="service-card" data-service="coating">
+                <img src="фото для раздела услуг/комплекс наращивание+дизайн.jpg" alt="Покрытие ногтей">
+                <div class="service-overlay"></div>
+                <h3 class="service-title">Покрытие ногтей</h3>
+                <a href="service_details.html?service=coating" class="service-btn">Подробнее</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="price" class="price-section">
+        <div class="price-header">
+            <h2 class="section-title section-title--left">Цены на основные услуги</h2>
+            <a href="#price-list" class="btn-outline">Все цены</a>
+        </div>
+        <div class="price-container" id="price-list">
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Маникюр комплекс</span>
+                    <span class="price-desc">снятие, маникюр, выравнивание, покрытие</span>
+                </div>
+                <span class="price-cost">1900 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Наращивание ногтей комплекс</span>
+                    <span class="price-desc">на верхние формы, укрепление гелем/акрилом, покрытие</span>
+                </div>
+                <span class="price-cost">3000 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Коррекция наращивания</span>
+                    <span class="price-desc">снятие геля, укрепление, покрытие</span>
+                </div>
+                <span class="price-cost">2500 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Дизайн (один палец)</span>
+                    <span class="price-desc">кошачий глаз, френч, стемпинг, рисунок, втирка</span>
+                </div>
+                <span class="price-cost">от 50 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Шармы, сложный рисунок, починка</span>
+                </div>
+                <span class="price-cost">от 100 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Маникюр комбинированный</span>
+                </div>
+                <span class="price-cost">700 ₽</span>
+            </div>
+            <div class="price-row">
+                <div class="price-name-block">
+                    <span class="price-name">Педикюр</span>
+                </div>
+                <span class="price-cost">от 1400 ₽</span>
+            </div>
+        </div>
+
+        <h3 class="promo-title">Акции</h3>
+        <ul class="promo-list">
+            <li>Приведи подругу и получи скидку <strong>15%</strong></li>
+            <li>Первое посещение — скидка <strong>20%</strong></li>
+        </ul>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="portfolio-header">
+            <div class="portfolio-header-left">
+                <h2 class="section-title section-title--left">Наши работы и отзывы</h2>
+                <p class="portfolio-instagram">Смотреть больше в <a href="#" target="_blank" rel="noopener">Instagram</a></p>
+            </div>
+            <div class="portfolio-header-right">
+                <a href="#portfolio" class="btn-outline">Все работы</a>
+                <div class="carousel-counter">
+                    <span id="carousel-current">1</span>/<span id="carousel-total">8</span>
+                    <div class="carousel-progress">
+                        <div class="carousel-progress-bar" id="carousel-progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-container">
+            <button class="carousel-arrow prev-arrow" id="btn-prev" type="button" aria-label="Назад">&lsaquo;</button>
+            <div class="carousel-track-wrapper">
+                <div class="carousel-track" id="carousel-track">
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-10-01_23-09-00.jpg" alt="Работа 1"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-10-13_16-15-47.jpg" alt="Работа 2"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-10-26_21-29-42.jpg" alt="Работа 3"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-11-10_17-51-52.jpg" alt="Работа 4"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-12-17_18-32-28.jpg" alt="Работа 5"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2025-12-29_14-59-47.jpg" alt="Работа 6"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2026-04-28_23-08-33.jpg" alt="Работа 7"></div>
+                    <div class="portfolio-item"><img src="примеры работ/photo_2026-02-03_16-16-56.jpg" alt="Работа 8"></div>
+                </div>
+            </div>
+            <button class="carousel-arrow next-arrow" id="btn-next" type="button" aria-label="Вперёд">&rsaquo;</button>
+        </div>
+    </section>
+
+    <footer id="book" class="site-footer">
+        <div class="footer-inner">
+            <a href="#main" class="footer-logo">
+                <img src="логотип/Снимок%20экрана%202026-05-19%20165326-Photoroom.png" alt="Кор Nails">
+            </a>
+            <nav class="footer-nav">
+                <a href="#main">Главная</a>
+                <a href="#services">Услуги</a>
+                <a href="#price">Прайс</a>
+                <a href="#portfolio">Наши работы</a>
+            </nav>
+            <p class="footer-welcome">
+                Добро пожаловать в Кор Nails — студию, где маникюр и педикюр выполняются с вниманием к деталям и заботой о вашем комфорте.
+            </p>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2026 Кор Nails. Сайт не является публичной офертой.</p>
+                    <p><a href="#">Политика обработки персональных данных</a></p>
+                </div>
+                <div class="footer-contact">
+                    <p>Запись по телефону: <a href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="service.html" class="fab-booking" aria-label="Онлайн запись">
+        <span>Онлайн</span>
+        <span>запись</span>
+    </a>
+
+    <div class="fullscreen-modal" id="fullscreen-modal" role="dialog" aria-modal="true" aria-label="Просмотр работы">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Закрыть">&times;</button>
+        <img src="" alt="Работа в полном размере" id="modal-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

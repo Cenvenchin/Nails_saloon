@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн-запись — Кор Nails</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-booking">
+
+    <header class="site-header">
+        <a href="nails_salon.html#main" class="logo">
+            <img src="логотип/Снимок%20экрана%202026-05-19%20165326-Photoroom.png" alt="Кор Nails">
+        </a>
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="nails_salon.html#main">Главная</a></li>
+                <li><a href="nails_salon.html#services">Услуги</a></li>
+                <li><a href="nails_salon.html#price">Прайс</a></li>
+                <li><a href="nails_salon.html#portfolio">Наши работы</a></li>
+            </ul>
+            <a href="service.html" class="btn-book-mobile">Записаться</a>
+        </nav>
+        <a href="service.html" class="btn-book">Записаться сейчас</a>
+    </header>
+
+    <main class="booking-page">
+        <div class="booking-card" id="booking-form-wrap">
+            <h1 class="booking-title">Онлайн-запись</h1>
+            <p class="booking-subtitle">Оставьте контакты — администратор свяжется с вами для подтверждения времени</p>
+
+            <form class="booking-form" id="booking-form" novalidate>
+                <div class="form-group">
+                    <label for="client-name">Ваше имя</label>
+                    <input type="text" id="client-name" name="name" placeholder="Например, Анна" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="client-phone">Номер телефона</label>
+                    <input type="tel" id="client-phone" name="phone" placeholder="+7 (900) 000-00-00" required autocomplete="tel">
+                </div>
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+        </div>
+
+        <div class="booking-success" id="booking-success" hidden>
+            <div class="booking-success-icon" aria-hidden="true">✓</div>
+            <h2 class="booking-success-title">Заявка принята</h2>
+            <p class="booking-success-text">Администратор вам скоро перезвонит</p>
+            <a href="nails_salon.html" class="btn-cta">На главную</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        (function () {
+            const form = document.getElementById('booking-form');
+            const formWrap = document.getElementById('booking-form-wrap');
+            const successBlock = document.getElementById('booking-success');
+
+            if (!form || !formWrap || !successBlock) return;
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('client-name');
+                const phone = document.getElementById('client-phone');
+
+                if (!name.value.trim() || !phone.value.trim()) {
+                    form.reportValidity();
+                    return;
+                }
+
+                formWrap.hidden = true;
+                successBlock.hidden = false;
+                successBlock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        })();
+    </script>
+</body>
+</html>

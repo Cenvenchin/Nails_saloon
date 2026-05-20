@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуга — Кор Nails</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-service">
+
+    <header class="site-header">
+        <a href="nails_salon.html#main" class="logo">
+            <img src="логотип/Снимок%20экрана%202026-05-19%20165326-Photoroom.png" alt="Кор Nails">
+        </a>
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="nails_salon.html#main">Главная</a></li>
+                <li><a href="nails_salon.html#services">Услуги</a></li>
+                <li><a href="nails_salon.html#price">Прайс</a></li>
+                <li><a href="nails_salon.html#portfolio">Наши работы</a></li>
+            </ul>
+            <a href="service.html" class="btn-book-mobile">Записаться</a>
+        </nav>
+        <a href="service.html" class="btn-book">Записаться сейчас</a>
+    </header>
+
+    <section class="service-hero" id="service-hero">
+        <div class="service-hero-inner">
+            <h1 id="service-title">Услуга</h1>
+            <p class="service-price-tag" id="service-price"></p>
+        </div>
+    </section>
+
+    <article class="service-detail-content">
+        <h2>Описание</h2>
+        <p id="service-description"></p>
+        <h2>Что входит</h2>
+        <ul id="service-includes"></ul>
+        <div class="service-detail-actions">
+            <a href="service.html" class="btn-cta">Записаться</a>
+            <a href="nails_salon.html#services" class="btn-back">← Все услуги</a>
+        </div>
+    </article>
+
+    <a href="service.html" class="fab-booking" aria-label="Онлайн запись">
+        <span>Онлайн</span>
+        <span>запись</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        const servicesData = {
+            manicure: {
+                title: 'Маникюр',
+                image: 'фото для раздела услуг/классический маникюрjpg.jpg',
+                price: 'от 700 ₽ · комплекс от 1900 ₽',
+                description: 'Классический и комбинированный маникюр с бережной обработкой кутикулы и формированием идеальной формы ногтей. Мы используем качественные средства и соблюдаем стерильность на каждом этапе.',
+                includes: [
+                    'Обработка и придание формы ногтям',
+                    'Работа с кутикулой',
+                    'Полировка ногтевой пластины',
+                    'По желанию — покрытие гель-лаком'
+                ]
+            },
+            pedicure: {
+                title: 'Педикюр',
+                image: 'фото для раздела услуг/педикюр.jpg',
+                price: 'от 1400 ₽',
+                description: 'Аппаратный и классический педикюр для ухоженных стоп и аккуратных ногтей. Процедура проходит комфортно, с вниманием к каждой детали.',
+                includes: [
+                    'Обработка стоп и ногтей',
+                    'Удаление огрубевшей кожи',
+                    'Придание формы ногтям',
+                    'Увлажнение и завершающий уход'
+                ]
+            },
+            extension: {
+                title: 'Наращивание ногтей',
+                image: 'фото для раздела услуг/комплекс наращивание.jpg',
+                price: 'комплекс от 3000 ₽ · коррекция от 2500 ₽',
+                description: 'Наращивание на верхние формы с укреплением гелем или акрилом. Создаём прочное, естественное покрытие с аккуратной архитектурой ногтя.',
+                includes: [
+                    'Подготовка натурального ногтя',
+                    'Наращивание на формы',
+                    'Укрепление гелем/акрилом',
+                    'Покрытие и финишная обработка'
+                ]
+            },
+            design: {
+                title: 'Дизайн ногтей',
+                image: 'фото для раздела услуг/дизайн ногтей.jpg',
+                price: 'от 50 ₽ за палец',
+                description: 'Индивидуальный дизайн: от лаконичного френча до сложных рисунков, стемпинга и втирки. Подберём стиль под ваш образ и настроение.',
+                includes: [
+                    'Френч, стемпинг, рисунок',
+                    'Кошачий глаз, втирка',
+                    'Шармы и декор — от 100 ₽',
+                    'Консультация по дизайну'
+                ]
+            },
+            coating: {
+                title: 'Покрытие ногтей',
+                image: 'фото для раздела услуг/комплекс наращивание+дизайн.jpg',
+                price: 'от 800 ₽',
+                description: 'Стойкое покрытие гель-лаком с выравниванием ногтевой пластины. Большая палитра оттенков — от нежного нюда до ярких акцентов.',
+                includes: [
+                    'Снятие старого покрытия',
+                    'Выравнивание базой',
+                    'Нанесение цвета и топа',
+                    'Сушка в LED-лампе'
+                ]
+            }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const key = params.get('service') || 'manicure';
+        const data = servicesData[key] || servicesData.manicure;
+
+        document.title = data.title + ' — Кор Nails';
+        document.getElementById('service-title').textContent = data.title;
+        document.getElementById('service-price').textContent = data.price;
+        document.getElementById('service-description').textContent = data.description;
+
+        const hero = document.getElementById('service-hero');
+        hero.style.backgroundImage =
+            "linear-gradient(135deg, rgba(58, 51, 66, 0.5), rgba(139, 107, 184, 0.4)), url('" + data.image + "')";
+
+        const list = document.getElementById('service-includes');
+        data.includes.forEach((item) => {
+            const li = document.createElement('li');
+            li.textContent = item;
+            list.appendChild(li);
+        });
+    </script>
+</body>
+</html>
